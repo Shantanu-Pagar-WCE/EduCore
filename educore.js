@@ -58,8 +58,7 @@ const documentationBtn =
    ========================================================= */
 
 const FIREBASE_DB_URL =
-    "https://eduseth-86c45-default-rtdb.firebaseio.com";
-
+    "https://edushet-default-rtdb.firebaseio.com/";
 
 /* =========================================================
    1C. FIREBASE REALTIME DATABASE CONFIG (READ - ESP32)
